@@ -1,0 +1,431 @@
+[
+  {
+    "chunk_id": "chunk_1",
+    "text": "welcome to the Cyber business podcast where we feature top Founders and entrepreneurs and share their inspiring\nstories now let's get started with the [Music]\nshow Matthew Connor here host of The Cyber business podcast where we feature successful Business Leaders CP law firms\ngreen energy companies and more today we're joined by the author of zero to engine a story of the American dream and\nthe CEO of ngt Academy Terry Kim Terry welcome to the show thanks Matthew for having me on the\nshow super glad to be here H super glad to have you before we get too far into it a quick word from our sponsors this\nepisode is brought to you by cyberlink.com that's cybery nx.com you\nknow if a hacker is in your system most people and most companies don't until the hacker done what they came to do uh\nwith Cyber Links intrusion detection you'll know if a hacker finds his way past your security before they can do\nharm find out more at cyberlink.com that's cybery nx.com and now back to our",
+    "metadata": {
+      "domain": "IT",
+      "topic": "Cyber",
+      "content_type": "Story",
+      "reference_link": "https://www.youtube.com/watch?v=3OBREA0u_W4",
+      "source_type": "YouTube"
+    }
+  },
+  {
+    "chunk_id": "chunk_2",
+    "text": "harm find out more at cyberlink.com that's cybery nx.com and now back to our\nshow har I think that that Segways pretty nicely into um into into our\nguest here so Terry you've got a a pretty decent background in in cyber security yourself\nyeah that's correct yeah I started my career in the Air Force um at around 25\nyears ago so been in the IT industry for quite some time now fantastic um so I'd\nlike to talk about your book you got a great new book I'm I started reading it the other day really interesting stuff\num can you tell us uh what was the inspiration for for zero to\nengineer yeah so zero to engineer was a inspiration actually back when I was\nworking at Cisco and um it was during my Cisco in ARIS to days uh where I would\nbasically I Was An Architect and I would build IT solutions for top Fortune 500 companies and a lot of cios and it\ndirectors would come to me asking for engineering talent and I would ask them",
+    "metadata": {
+      "domain": "IT",
+      "topic": "Cyber Security",
+      "content_type": "Story",
+      "reference_link": "https://www.youtube.com/watch?v=3OBREA0u_W4",
+      "source_type": "YouTube"
+    }
+  },
+  {
+    "chunk_id": "chunk_3",
+    "text": "directors would come to me asking for engineering talent and I would ask them\nlike hey you know are you having challenges and they would tell me that especially the new Workforce coming into\nthe workforce like college grads that they didn't have any Hands-On training and they would flunk uh the technical\ninterview process over and over again so what I found was there there were a lot of\ngreat candidates that L good on paper with the diplomas and even certifications we call them paper\ncertified in the IT industry they might look good on paper but they really lack\nthe hands-on experience and the actual competent skills they really need to perform on the job on day one so the\nidea was really could I take someone from zero to engineer instead of four years and the answer was yes cuz I did\nit you know I was in the Air Force I we taught 18 19 year olds that didn't even\nknow anything about cyber security and we had to train them up to set up Mission critical networks in the",
+    "metadata": {
+      "domain": "IT",
+      "topic": "NewHires",
+      "content_type": "Story",
+      "reference_link": "https://www.youtube.com/watch?v=3OBREA0u_W4",
+      "source_type": "YouTube"
+    }
+  },
+  {
+    "chunk_id": "chunk_4",
+    "text": "battlefield and those networks had to be secure they had to be set up properly\nand so this whole concept of you know when I saw it Tech now they're shut down\nthey got shut down in 2016 by the government I mean they were the biggest it you know infomercial right on the\nevening nights they were charging $80,000 for a four-year Network admin\ndegree and I knew there was a better way so that that's what actually spun this\nidea of zero to engineer and I started mentoring some students and found success and that's how ngt Academy was\nborn and I turned that concept of zero to engineer into a book incorporating my\nentire story everything that I've used in terms of tools Frameworks and\nstrategies to propel people's career into the IT industry and how to land your dream it job without the college\ndegree obtain Financial Freedom and work on the latest Technologies that's great so your uh\nyour target market there for the book obviously is somebody looking to transition into into it right with or",
+    "metadata": {
+      "domain": "IT",
+      "topic": "Career Transition",
+      "content_type": "Story",
+      "reference_link": "https://www.youtube.com/watch?v=3OBREA0u_W4",
+      "source_type": "YouTube"
+    }
+  },
+  {
+    "chunk_id": "chunk_5",
+    "text": "without a degree which that's correct which I think is fantastic because as you look at you know there are so many\njobs that are going to go through a very difficult transition I mean take a look at truck drivers for instance they're\ngoing to go through a massive transition and a lot of truck drivers trying to do their you know a code academy try to\nbecome a programmer and and and get out of the you know get get off a sinking ship if you will right so um I I think\nyou're you're perfectly time I think there's a Hu we we know there's a huge demand for it in the in the it and cyber\nsecurity space so hudos on on you know getting that out there um and on on ngt\nAcademy so I I'd like to kind of dive into that a little as well because I think that's that's really really\nbrilliant it's a great idea there's huge necessity for it and here on the the\nCyber business podcast we like to get into kind of the nuts and bolts of of business and kind of um I of say",
+    "metadata": {
+      "domain": "IT",
+      "topic": "Transition",
+      "content_type": "Advice",
+      "reference_link": "https://www.youtube.com/watch?v=3OBREA0u_W4",
+      "source_type": "YouTube"
+    }
+  },
+  {
+    "chunk_id": "chunk_6",
+    "text": "Workshop it but but really kind of discuss the actual nuts and bolts of of\nbusiness so um so let's go with ngt Academy can you give us a a breakdown of of what it is what you're trying to do\nthe overview and then then we'll go from there a absolutely um ngt Academy is an\nonline Premiere Academy where you can train in in four months versus four years of college and how we've kind of\nrevers engineered um the idea that you need to go to college for four years is that we focus on the Technical Training\nso all all of our programs um if you go to our website nt. Academy you'll see\nthat we have network engineering we have cyber security and then we'll be launching devops and Cloud um later this\nmonth or late next month and then we also have product uiux and uh data science AI taken off uh taking the sto\nMarket by storm so we've got a track that's coming out but basically we want to be your number one it Academy um when",
+    "metadata": {
+      "domain": "IT",
+      "topic": "Academy",
+      "content_type": "Example",
+      "reference_link": "https://www.youtube.com/watch?v=3OBREA0u_W4",
+      "source_type": "YouTube"
+    }
+  },
+  {
+    "chunk_id": "chunk_7",
+    "text": "it comes to an alternative to uh college and so we're a tenth of the cost of a college education and we can train you\nin four months and we provide career services so it's a self-paced program\nweekly live coaching depending on what module or kind of what Milestone you're at in the program well we're going to\nbuild a strong foundation and then also assign you multiple Keystone projects and mentors and then you go through\nthese projects like you get to plan architect and roll out an entire infrastructure project like uh to work\non Switching routing Voiceover IP Cloud ipct tunneling setting up a disaster\nrecovery site like real world stuff and this is what they don't teach you in in Academia and and that's the unfortunate\nthing but we know this can be done because both me and my co-founder were both instructors in the Air Force with\ntop secret clearances and we had to train people in four months so ngt Academy is your number one platform to",
+    "metadata": {
+      "domain": "IT",
+      "topic": "Alternative",
+      "content_type": "Example",
+      "reference_link": "https://www.youtube.com/watch?v=3OBREA0u_W4",
+      "source_type": "YouTube"
+    }
+  },
+  {
+    "chunk_id": "chunk_8",
+    "text": "train if you want to get into it um if you're already stuck in it because we also see 30% of our students are in\nentrylevel job roles and they don't know how to move up the rank so we help upskill them as well but we also have a\nlot of people that are switching careers whether it's truck drivers we've have a lot of like retail Warehouse banking um\nyou name it we've taken pretty much every Walk of Life or career path and\nswitch them into um an IT professional and you know we like to take a lot of\nPride and credit on how um efficient our training is because we've taken a forklift driver literally drowned in\nstudent loan debt and um almost gave up on his dream to get into it now he works\nat Google um as a network and and he didn't need to come out of an Ivy League school to do that and then we\nalso have like a bike rider in New York City 60 years old making 400 a week and\nwe landed him a a six-figure job at a centure as a cyber security analyst in",
+    "metadata": {
+      "domain": "IT",
+      "topic": "Upskilling",
+      "content_type": "Story",
+      "reference_link": "https://www.youtube.com/watch?v=3OBREA0u_W4",
+      "source_type": "YouTube"
+    }
+  },
+  {
+    "chunk_id": "chunk_9",
+    "text": "we landed him a a six-figure job at a centure as a cyber security analyst in\nin nine months like talk about career switch changes right like we're known for that so it's not about training or\ndiploma for us it's about life transformation we love changing people's lives and and this is our mission here\nto change a million lives with our school um by 2030 that's fantastic I mean hudos and\nif uh and I hope that we can help Propel that that mission help get you on the way because I think it's so so critical\nI was I was Army uh as well for about 10 years and so totally totally agree with\nyou I think there's there's a huge um there's a huge void and I I think this\nis actually the key I mean it's fine when when you want to be a doctor a lawyer but when it comes to things like\ncyber security the the traditional University route is it I\ndon't think it's it's the best it's F you know that even when it comes to programming there's so much in",
+    "metadata": {
+      "domain": "IT",
+      "topic": "Career Switch",
+      "content_type": "Story",
+      "reference_link": "https://www.youtube.com/watch?v=3OBREA0u_W4",
+      "source_type": "YouTube"
+    }
+  },
+  {
+    "chunk_id": "chunk_10",
+    "text": "technology where that isn't necessarily the right solution for what you're\nlooking to do it might be if you want to get in maybe onto the business side of things and you want to go and get your\nMBA so you can understand more of that um okay that makes a lot of sense but\nfor the I want to be a a network engineer you're not going to get a lot\nof what you need just as you're saying from that that college experience so you're going to come out you know with\nno experience with no real understanding some great academic understanding you can you know the the computer science\nBasics you got but not when it comes to the network infrastructure and how to\nroll that out how to engineer it so I think that's brilliant so let me ask you so when did did you start ngt\nacademy uh 2016 and it's it's about yeah it's like\nlike you can talk to talk but can you walk to walk and I would say you know you you you pair up any college student",
+    "metadata": {
+      "domain": "IT",
+      "topic": "Network",
+      "content_type": "Example",
+      "reference_link": "https://www.youtube.com/watch?v=3OBREA0u_W4",
+      "source_type": "YouTube"
+    }
+  },
+  {
+    "chunk_id": "chunk_11",
+    "text": "with our our graduate and you're going to see a 10x difference because we validate on Real World skills and as\nyou've been in the Army and myself in the military it's like it's skills-based training in the military it's like we\nneed to train these people to be job competent or job ready is what we call it and that's how we've designed our\nprograms for students to be job ready and like right now there couldn't be a better time to break into it I broke\ninto it in 2000 and um here 2023 you got so many cool it Trends going on but\nthere's 5723 192 cyber security jobs open right\nnow here in the USA alone I'm looking at the heat map it's it's pretty wild so\nwild wild west if you want to break into an amazing career it you know a lot of people think it and oh I got to learn\ncoding and programming I see a lot of truck drivers trying to learn how to code and we have a lot of students fail",
+    "metadata": {
+      "domain": "IT",
+      "topic": "Cyber Security",
+      "content_type": "Advice",
+      "reference_link": "https://www.youtube.com/watch?v=3OBREA0u_W4",
+      "source_type": "YouTube"
+    }
+  },
+  {
+    "chunk_id": "chunk_12",
+    "text": "coding boot camps and come to us because it's like I've always wanted to get into Tech but you know I I thought you had to\nbe a programmer and I'm just like there's so many there's hundreds of jobs outside of software programming in fact\nsoftware boot camps are having more struggles right now um with the demand and the layoffs with a lot of the coding\nuh Engineers um it doesn't um impact our business because we're the network guys\nwe're the cyber security guys we're the cloud guys we're the infrastructure and application all the way from you know\nphysical layer all the way to the application layer and and there's so many jobs in in Information Technology\noh 100% And and we already know that AI is going to basically eradicate the need\nfor most programmers very very quickly so and it you make a really interesting\npoint about so the education you know or at least the marketing education that\npeople have re you know received when it comes to oh how do I get into Tech it's",
+    "metadata": {
+      "domain": "IT",
+      "topic": "Coding Jobs",
+      "content_type": "Story",
+      "reference_link": "https://www.youtube.com/watch?v=3OBREA0u_W4",
+      "source_type": "YouTube"
+    }
+  },
+  {
+    "chunk_id": "chunk_13",
+    "text": "people have re you know received when it comes to oh how do I get into Tech it's\noh go to a coding boot camp it's just a few months you'll be able to get a job with Google that was a great thing six\nyears ago seven years but today okay it's time for a transition and you\nreally are setting people up for the the F you know for a future career because\nthe future is in in the cyber security side it's not on the coding side for sure and so um I I think that's\nfantastic so let me ask you so there you are it's let's go go from the the beginning of ngt Academy it's 2016 you\nsay right you got this idea you're like hey wait I've got a better mouse trap so\nhow do you go from uh from this idea to actually starting ngt Academy and and\nwhat happens after that yeah so I created a course on um\nbasically I called it to zero to engineer it was a $500 course 497 I enrolled like 12 students into it um\ngave a massive transformation um breaking into their dream it job and I was like you know",
+    "metadata": {
+      "domain": "IT",
+      "topic": "Career",
+      "content_type": "Story",
+      "reference_link": "https://www.youtube.com/watch?v=3OBREA0u_W4",
+      "source_type": "YouTube"
+    }
+  },
+  {
+    "chunk_id": "chunk_14",
+    "text": "gave a massive transformation um breaking into their dream it job and I was like you know\nwhat I can scale this thing with a technical platform and so right from the\nstart we knew we wanted to build a tech platform right so we're not like on kajabi or dinkic or some some generic\nLMS we actually hired a CTO and a uiux designer those were our first two hires\nbecause we wanted to build a platform that can scale to serve millions of users so our our actual learning\nplatform in itself is designed for gamification upleveling discussion\nboards beautiful user experience in an online community unlike you know like a\ncollege portal um so you know rewind 2016 we were like hey we want to go all\ninto this idea um how about we um because I knew I wanted to raise vure capital for this cuz I wanted to take it\npublic one day and so we decided to raise um you know money and we got\naccepted into this startup incubator out of New York City um n SF so um we got",
+    "metadata": {
+      "domain": "IT",
+      "topic": "Scaling",
+      "content_type": "Story",
+      "reference_link": "https://www.youtube.com/watch?v=3OBREA0u_W4",
+      "source_type": "YouTube"
+    }
+  },
+  {
+    "chunk_id": "chunk_15",
+    "text": "accepted into this startup incubator out of New York City um n SF so um we got\naccepted into Angel pad um spent two months in New York City drafting up the business plan and in the pitch deck and\nthen moved to San Francisco for another two months for demo day and ended up um\nliving in the Streets of San Francisco pitching angels and VCS and we got really lucky um you know through um\nperseverance like on week seven I I got a meeting and finally landed Joe Montana\num you know MVP Hall of Famer yeah love Joe he he basically seeded in our seed\nround for 250k and I was able to end up raising you know a little over a million\ndollars um in in the two Monon period And I told my co-founder at the time I said if we raised $1 million we're\nmoving our company and our families to California Silicon Valley and um I guess\nthe rest is history from there but that that was kind of the starting point and we both quit our jobs and we got $50,000",
+    "metadata": {
+      "domain": "Leadership",
+      "topic": "Startup",
+      "content_type": "Story",
+      "reference_link": "https://www.youtube.com/watch?v=3OBREA0u_W4",
+      "source_type": "YouTube"
+    }
+  },
+  {
+    "chunk_id": "chunk_16",
+    "text": "that was the first investment into ngt from Angel pad wow okay so there you go you got a\nquarter you know Mill from from Joe Montana which is just cool and then um\nand then you you finish raising the other million then what happen so it's it's you your co-founder and I think you\nsaid you brought on a CTO and a uiux developer you started developing your\nown platform inhouse uh now this is what now still 2016 yeah 2016 um raised in\nthe summer moved uh to San Jose California in the fall um got a small\nwework office um for a four-person team and uh hired those two guys and it was a\nfour-person team and we got like um we got the LMS um designed done and we\nstarted coding away and so that that was the first year was let's build this LMS and then in the background while our\nproduct um and our CTO team basically was building LMS me and Jacob said hey let's create a you know a flagship\nprogram uh for networking and cyber and so um you know that's how we started and",
+    "metadata": {
+      "domain": "Leadership",
+      "topic": "Investment",
+      "content_type": "Story",
+      "reference_link": "https://www.youtube.com/watch?v=3OBREA0u_W4",
+      "source_type": "YouTube"
+    }
+  },
+  {
+    "chunk_id": "chunk_17",
+    "text": "program uh for networking and cyber and so um you know that's how we started and\nwe created our Flagship program and uh that's been our strongest program uh since we Inception fantastic so you\nbuild out that program now how do you go about um acquiring students what what's your\nstrategy how did you lay this out now you've got a platform you got you've got a a program to sell what steps do you\ntake now yeah so with any business you know once you know your a Target customer um and you understand your\nvalue or product or service you want to offer them um you want to you know um create a nice beautiful website and\nstart generating leads and so we used Facebook and Instagram um primarily um\nin our early days and yeah it's it's you know if the product is good it it'll\nreturn some type of investment back like put a dollar in and get $3 back and then\nyou figure out how to scale that and serve more more students so that's how we got first started so Facebook and",
+    "metadata": {
+      "domain": "IT",
+      "topic": "Acquisition",
+      "content_type": "Advice",
+      "reference_link": "https://www.youtube.com/watch?v=3OBREA0u_W4",
+      "source_type": "YouTube"
+    }
+  },
+  {
+    "chunk_id": "chunk_18",
+    "text": "Instagram ads or did you go straight just hey we're going to build content and and go organically how did how did\nyou go about it well we had to build our platform so we we we waited probably\nalmost um 9 months or a year um I would say nine months and then we launched our\nfirst version on the platform um and yeah we just started running ads and and\nstarted enrolling students and um off we went no kidding so you'd say all your\nyour real growth then it it's all just advertising LinkedIn and and Instagram\nthat's that's where that's that's gone right all from that's correct we have organic content too so like don't get me\nwrong like we have we have 100K subscribers on our YouTube channel so we\nhave like subnetting videos like that reach 1.2 million views and things like that and we have a Blog and so you know\nSEO traffic is very important for business owners that are listening like I wish I did more SEO in the early days",
+    "metadata": {
+      "domain": "Leadership",
+      "topic": "Growth Strategy",
+      "content_type": "Advice",
+      "reference_link": "https://www.youtube.com/watch?v=3OBREA0u_W4",
+      "source_type": "YouTube"
+    }
+  },
+  {
+    "chunk_id": "chunk_19",
+    "text": "but um how to be a network engineer like we Google rank pretty high on that and\nthat's just a Blog article so it's like SEO and organic traffic is I would say\neven more important for the long term um because short term like you're going to have to rely on these other platforms\nbut now you've got Google you've got YouTube You've Got Tik Tok you've got Pinterest you've got so many other\nplatforms it's like pick one and then scale to others other channels as you need to grow beyond that yeah well you\nknow you mentioned Tik Tok and I'm kind of curious because I I think there's a there's so much opportunity on those on\nplatforms like Tik Tok whether it's kind of building up your own or using micro\ninfluence ERS or influencers have you guys explored that um what's what's your\ntake where do you guys stand on that yeah right now we're actually in the middle of a uh referral program that\nwe're looking to launch and using micro um to macro influencers um in the",
+    "metadata": {
+      "domain": "IT",
+      "topic": "SEO",
+      "content_type": "Advice",
+      "reference_link": "https://www.youtube.com/watch?v=3OBREA0u_W4",
+      "source_type": "YouTube"
+    }
+  },
+  {
+    "chunk_id": "chunk_20",
+    "text": "we're looking to launch and using micro um to macro influencers um in the\nnetworking cyber or it field so that's something in the works that we're going to launch in q1 of next year but here in\nQ4 we do have an epic referral program so if you're listening to this and you want to um learn more about it you can\ndefinitely grab my free book and that book will allow you to access the referral program\nso zero engineer.com SL book you can grab the book there for free all you got\nto do is pay for shipping and then you get access to our referral program so every student that you send our way and\nthey enroll you get $500 so it's a pretty pretty nice referral program you know you enroll\nfive students a month you get 2500 little side hustle right so yeah um and then the ambassador program we're going\nto double that uh next year and that's what we're going to launch across all the micro influencers and whatnot that's\ngreat so let's take this from the uh from the students perspective so let's",
+    "metadata": {
+      "domain": "IT",
+      "topic": "influencers",
+      "content_type": "Example",
+      "reference_link": "https://www.youtube.com/watch?v=3OBREA0u_W4",
+      "source_type": "YouTube"
+    }
+  },
+  {
+    "chunk_id": "chunk_21",
+    "text": "great so let's take this from the uh from the students perspective so let's\nsay you're uh let's go back to the truck driver your truck driver you you're listening to the podcast you're like\nI want to do this this would be perfect for me I didn't really like the whole coding thing I want to but Network\nEngineers cyber security that sounds fantastic so um how do they go about it\nwhat's their what's their you know is there an upfront cost they got to come out of pocket is there are there student\nloans how's it work yeah we've had different models over the per uh over the last six seven years um we even\ntried to zero tuition down uh 10% of their income for four years it sounds great on paper but at the end of the day\nthere's not enough skin in the game so um it's really not a good business model to scale in my opinion um I'd like to\ndirect the consumer model uh where students pay up front um and they can\ntake a loan or get on a payment plan so um our tuition is a flat",
+    "metadata": {
+      "domain": "IT",
+      "topic": "CareerChange",
+      "content_type": "Advice",
+      "reference_link": "https://www.youtube.com/watch?v=3OBREA0u_W4",
+      "source_type": "YouTube"
+    }
+  },
+  {
+    "chunk_id": "chunk_22",
+    "text": "take a loan or get on a payment plan so um our tuition is a flat\n10,500 um for our Flagship program uh that gives you 18 months access uh you\ncan earn up to nine certifications get access to three Capstone projects and it comes with career services and we also\nhave a money back guarantee like if you don't get a job within one year of completing our program um we'll refund\nyour entire tuition so it becomes a no-brainer um offer guarantee\num because we believe in our product and we believe in our services so um if you're curious all you got to do is go\nto nt. academy check out the programs there or you can go to zero engineer.com actually and you can see all the case\nstudies student successes um and there's a nice video introduction of of of what\nwe're all about so um that could get you started that's that's fantastic man I\nmean like like that's really fantastic so let me ask you oh oh oh to piggyback on that you can get a loan and so the",
+    "metadata": {
+      "domain": "IT",
+      "topic": "tuition",
+      "content_type": "Advice",
+      "reference_link": "https://www.youtube.com/watch?v=3OBREA0u_W4",
+      "source_type": "YouTube"
+    }
+  },
+  {
+    "chunk_id": "chunk_23",
+    "text": "loans will bring down your monthly costs to about uh 250 to 450 a month so like\nwho who can't afford 250 or 450 like if this is the program I designed for myself if I was 21 and I had the option\nto go to ngt versus Air Force I would have I would have chose ngt Academy um because within two three years you're\ngoing to be making six figures and four four to six years into the career like if you're really like awesome at what\nyou're do like you could easily make 200k Plus in this field it's it's just so insane and it's very uh you know\ncomparable to like a do doctor or lawyer pay even oh yeah no it's it's it's fantastic I mean it's just there there's\nso much opportunity in fact you know as you go up those ranks I was just reading um that the for um ciso they're you're\nyou're now looking at the average pay being being up up in the near $500,000\nwhen you're working at a large organization so we're talking serious pay now and even at the smaller",
+    "metadata": {
+      "domain": "IT",
+      "topic": "CareerPay",
+      "content_type": "Advice",
+      "reference_link": "https://www.youtube.com/watch?v=3OBREA0u_W4",
+      "source_type": "YouTube"
+    }
+  },
+  {
+    "chunk_id": "chunk_24",
+    "text": "organizations as you as you drop down you're still looking at at you know 300 to $400,000 a year 100% go from from\nnothing work your way up to that uh that where else are you GNA find that I mean\nyou're not you're into none none just point blank\nso let's go back to the the certifications you said you can get I think said nine certifications are these\nCompTIA what what kind of certifications we talking about so it depends on the career pathway you want you want to\nchoose um we have our own in-house so we treat kind of like coma Cisco all all\nthe vendor shts Microsoft AWS all of them kind of is a commodity because at the end of the day like if you've been\nin it for a long time you know there's people that just there's there's test dump sites there's brain dumps and\nthat's a big problem in the industry is that people are memorizing a pool of questions to pass these exams but it's\nnot practical uh assessment so uh we reversed it um in the early training we",
+    "metadata": {
+      "domain": "IT",
+      "topic": "Certifications",
+      "content_type": "Advice",
+      "reference_link": "https://www.youtube.com/watch?v=3OBREA0u_W4",
+      "source_type": "YouTube"
+    }
+  },
+  {
+    "chunk_id": "chunk_25",
+    "text": "not practical uh assessment so uh we reversed it um in the early training we\nprovide our own in-house search so for example if you want to be a network engineer we have our own full stack\nNetwork associate CT that you get where we validate you on over a hundred real world skills once you passed that it's\nmore of a practical exam right there's also a written exam but the practicality of it is that we're going to certify you\nthat you can do the job and and and when you get through our three Capstone projects an infrastructure buildout Data\nCenter and firewall upgrade right we're going to um then issue the full stack\nNetwork professional certification now once you pass our fundamentals and our\nprojects then we um right before the career uh you know hunting phase or\ncareer job search phase where we match you with our career um uh counselors and\num specialist is that we're going to make sure that you get one of the industry search so if you want to be a cyber",
+    "metadata": {
+      "domain": "IT",
+      "topic": "Certification",
+      "content_type": "Example",
+      "reference_link": "https://www.youtube.com/watch?v=3OBREA0u_W4",
+      "source_type": "YouTube"
+    }
+  },
+  {
+    "chunk_id": "chunk_26",
+    "text": "security maybe it's a Security Plus um and maybe the cissp or or some\nadditional C maybe certified ethical hacker we'd like to kind of get one and two CTS um on top of our CTS so maybe\nthree to five CTS uh for a graduate and then if you want to be a network engineer we'll we'll throw in the Cisco\nCCNA on top of our two other Sears so you come out with three fsna fsnp for\nthe Capstone projects and then uh the CCNA but the truth be told um Matthew we\nhave students that don't even get other shts and just get our own CTS and then\ngo get a job because they just crushed the job interview and that's what's mostly important here is is like can you\ndo the job because I think what we're seeing in the IT industry is managers there they want to hire um competent\npeople that have the skills or have the potential or have the capacity to have\nsome hands-on experience through their own learning through a platform like ours or maybe they built their own Labs",
+    "metadata": {
+      "domain": "IT",
+      "topic": "Certification",
+      "content_type": "Advice",
+      "reference_link": "https://www.youtube.com/watch?v=3OBREA0u_W4",
+      "source_type": "YouTube"
+    }
+  },
+  {
+    "chunk_id": "chunk_27",
+    "text": "you know and got their hands dirty and that's that's the that's the workforce that needs to come in I love that so I I\nreally like this the the career counselor approach and and I'd like to kind of explore that more so let's say\nI'm a I'm a prospective student I love the idea want to get into into cyber\nsecurity a little concerned because you know uh the you know $10,000 is is that's real\nmoney great but you got to invest in yourself I get that I'm so I want to do\nthis now I I don't know where to go once I've learned this information how am I\ngoing to find the job um and now tell me about this whole career counselor thing\nhow are you going to help me get get the my my foot in the door and get into the into the industry yeah so we have a\n90day game plan for each graduate once they graduate depending on the city and\nlocation where they're at uh we'll do their resume um we'll help them with",
+    "metadata": {
+      "domain": "IT",
+      "topic": "Career",
+      "content_type": "Advice",
+      "reference_link": "https://www.youtube.com/watch?v=3OBREA0u_W4",
+      "source_type": "YouTube"
+    }
+  },
+  {
+    "chunk_id": "chunk_28",
+    "text": "location where they're at uh we'll do their resume um we'll help them with\ntheir LinkedIn profile for personal branding we also help them with their um cover letters and also their outbound\nOutreach messages and things like that and um they can o apply to any open\nposition first of all so you know like I said there's over half a million open cyber jobs um and networking is the\nfeeder Ral for a lot of these jobs so that's a combination of cyber and working in other fields but um we\nbasically match make them if there's an employer match so we have over 500 employers on our Network so if there's a\nrecruiter match or an employer match we'll do that if not we really prepare them to apply to any job in the open\nmarket because right now the it Workforce is in huge demand right now um\nand they can't fill these positions fast enough so um I guess you know it's it's\na combination of having so many open Jobs Plus our uh 500 plus employer",
+    "metadata": {
+      "domain": "IT",
+      "topic": "Cyber Jobs",
+      "content_type": "Advice",
+      "reference_link": "https://www.youtube.com/watch?v=3OBREA0u_W4",
+      "source_type": "YouTube"
+    }
+  },
+  {
+    "chunk_id": "chunk_29",
+    "text": "a combination of having so many open Jobs Plus our uh 500 plus employer\nNetwork that allows us to um you know be very successful at placing these students in jobs so we have about a nine\nout of 10 success rate uh once they graduate wow that's fantastic man I I love\neverything about this this is this is so great it's so timely it's the right P\nyou know it's the right Focus it's the right way to do it um I think you know I\nthink far too often people take more of an academic approach and I'm not I'm not you know kind of trashing Academia but I\nthink that when you when you look at cyber security and it there is a very\nrealworld uh kind of skill set that's needed yeah you have to understand some\nthe the fundamentals why it works how it works but you get that as you as you go\nthrough the the kind of Hands-On not just like you know click this do that that but kind of the The Real World",
+    "metadata": {
+      "domain": "Leadership",
+      "topic": "Cyber Security",
+      "content_type": "Story",
+      "reference_link": "https://www.youtube.com/watch?v=3OBREA0u_W4",
+      "source_type": "YouTube"
+    }
+  },
+  {
+    "chunk_id": "chunk_30",
+    "text": "experience of oh why do we do that that's why we do it this way and this is how these things work you know that kind\nof that military style training which I think is is so great you just get in\nthere and you start learning it with you know roll up your sleeves get dirty start figuring it out and and learning\nit handson I think is a really great approach for people who you know maybe\nuh just aren't kind of naturally that that academic book B learner and and so\nI mean this is just fantastic so let me ask you how close to your goal for 2030\nare we I know you're you're still kind of early on and I know this will snowball but but I gotta ask it's it's\nall big right there how close to the goal are we um I mean we've got a long ways to go we've we've onboarded\nprobably close to 50,000 students in the past seven years um through our programs\ncourses and that's pretty much everything we we offer awes so we're making definitely strides and impact",
+    "metadata": {
+      "domain": "Leadership",
+      "topic": "Training",
+      "content_type": "Advice",
+      "reference_link": "https://www.youtube.com/watch?v=3OBREA0u_W4",
+      "source_type": "YouTube"
+    }
+  },
+  {
+    "chunk_id": "chunk_31",
+    "text": "there we're also working on an m&a uh this quarter um that might move into next quarter to expand our tracks and to\nalso uh scale over to uh the Asia Asia pack and also Europe um so that's kind\nof in the work for 2024 but you know at one point we'd like to be you know\nimpacting 50 to 100,000 students every year with with our Academy so um yeah\none life at a time that's Fant fantastic so so I got to ask I mean on the scaling\nside you know there there's so much human interaction here where you've got\nyou've got live coaching every week you've got career counselors so there's\nactual you know human beings involved so it's not just perfectly scalable where\nyou just throw in some more throw in some more servers to handle the bandwidth so how do you you how do you\nscale that is it something where it's kind of quick and easy what what what's\nyour plan there yeah the platform allows us to scale and our new model allows us to scale efficiently because we have",
+    "metadata": {
+      "domain": "Leadership",
+      "topic": "Scaling",
+      "content_type": "Advice",
+      "reference_link": "https://www.youtube.com/watch?v=3OBREA0u_W4",
+      "source_type": "YouTube"
+    }
+  },
+  {
+    "chunk_id": "chunk_32",
+    "text": "mastered our program where it's self-paced with weekly 6090 minute calls\nso it's a on to many group coaching call but it allows us to serve the students in a live manner so they can never feel\nstuck um and have access to live our live instructors and mentors uh on a\nweekly basis and and then the platform allows us to scale we've tried live\ninstruction um in 2020 and 2021 for two years straight running six month boot\ncamps and and it just wasn't scalable and and it wasn't as effective whereas\nnow if you're you know a nurse working 80 hours a week and you want to break\ninto Healthcare it which is a huge huge vertical and pays extremely well and you\nonly have to work 40 hours once you're in it or you'll get paid overtime if you're on hourly but um that is a good\ntransition and um where was I going with that um scaling yeah oh scaling yeah so\nyou could be doing 20 hours per week um through our program uh self-paced or you",
+    "metadata": {
+      "domain": "Leadership",
+      "topic": "Group Coaching",
+      "content_type": "Example",
+      "reference_link": "https://www.youtube.com/watch?v=3OBREA0u_W4",
+      "source_type": "YouTube"
+    }
+  },
+  {
+    "chunk_id": "chunk_33",
+    "text": "you could be doing 20 hours per week um through our program uh self-paced or you\ncan put in 10 hours a week so we have a lot of students that put 10 or 30 hours but it allows you to go at your own pace\nthat's why we have students graduating at three months six months and nine months intervals yeah I I think think\nyou you you're spot on there and and I applaud you for for trying it but I I I\nthink that that that's been my experience with every sort of online course I've I've ever taken where it's\nokay those that are are scheduled first of all you your schedule can't always necessarily match that then you you've\nmissed it and okay fine you're catching up so in the end it ends up being one of these not live events anyway so if the\nwhole course is is planned out to be self-paced great set your schedule you\nwant to finish this thing up in in 6 weeks n weeks great if it's going to take you N9 months that's great too",
+    "metadata": {
+      "domain": "Leadership",
+      "topic": "Online Courses",
+      "content_type": "Advice",
+      "reference_link": "https://www.youtube.com/watch?v=3OBREA0u_W4",
+      "source_type": "YouTube"
+    }
+  },
+  {
+    "chunk_id": "chunk_34",
+    "text": "whatever your schedule you know permits so you learn and keep growing I I think that's brilliant and it fits so many\npeople's lifestyle you know and as they go to trans because most of these people I'm assuming are currently working some\njob and this is some sort of transition I mean I I suppose you you have you had\nkids right out of say high school or even dropping out of high school and and you know going to ngt Academy is this\nsomething you're seeing yeah yeah we've had students as young as 18 all the way\nto 65 years old that's awesome yeah I love this I love this whole thing man um\nwell that's fantastic so um I would imagine that your your kind of your\nnetwork of 500 kind of partner companies now are these all larger companies or we\ntalking like you know kind of Fortune 500 Fortune you know 1,000 kind of companies that that have a need for a\nlot of entry level or what are what are we looking at yeah it's a good mixture",
+    "metadata": {
+      "domain": "Leadership",
+      "topic": "Growth",
+      "content_type": "Advice",
+      "reference_link": "https://www.youtube.com/watch?v=3OBREA0u_W4",
+      "source_type": "YouTube"
+    }
+  },
+  {
+    "chunk_id": "chunk_35",
+    "text": "lot of entry level or what are what are we looking at yeah it's a good mixture\nso I would say you know we have small businesses to medium to to Fortune 100\ncompanies all in there from the centur cisos of the world all the way to the\nmom and pops msps of the worlds that's fantastic now this is just super cool um\nso um yeah no I mean I I I just love this\nso if you're if you're anybody looking to to transition into it because I've I've been asked a numerous times I work\nwith a company uh no kidding whether they're a client or I'm I'm purchasing something from them invariably I can't\ntell I must have this question in the last year alone I've been asked\npersonally at least 10 12 times how do I\nget into into cyber security i' I'd like to to get go to it I'd like to come work for you how do I do this how do I get\nthere and people like hey can I work for you on the side can you train me up like you're working for you know one of our",
+    "metadata": {
+      "domain": "IT",
+      "topic": "Cyber Security",
+      "content_type": "Advice",
+      "reference_link": "https://www.youtube.com/watch?v=3OBREA0u_W4",
+      "source_type": "YouTube"
+    }
+  },
+  {
+    "chunk_id": "chunk_36",
+    "text": "our our clients or you're working for one of our our vendors and you're trying to come because you want to get into it so I get it the need is clearly there\nthe the the demand is is huge and the question is how do I do it so and this\nis a great now I have a a much better answer for people you know before it was you know I didn't have a great answer\nI'll be honest that was look you know are you sure that's what you want to get into like there's a lot you kind of have\nto have a a desire for this thing and not just I want a job that's kind of future proof it's fine if you want a job\nthat's kind of future proof you're good with people let's let's talk about sales okay cool but now uh this is this is\nfantastic this is much better so now I've got a place to send all these people who are like Hey how do I um\nabsolutely love this man love everything about it um well this is I you know I",
+    "metadata": {
+      "domain": "Leadership",
+      "topic": "Career Advice",
+      "content_type": "Advice",
+      "reference_link": "https://www.youtube.com/watch?v=3OBREA0u_W4",
+      "source_type": "YouTube"
+    }
+  },
+  {
+    "chunk_id": "chunk_37",
+    "text": "absolutely love this man love everything about it um well this is I you know I\nnormally I ask people to tell us where they can find out more information about you I'm going to ask you but I'm pretty\nsure that everybody's got it from the nt. academy and the zero to engineer\nyour background says it all but before we we finish finish up here can you tell everybody where they can find out more\nabout you and ngt Academy yeah so you can visit nt. Academy for General broad\ninformation if you want to uh book a call with one of our career enrollment special you can go to zero engineer.com\nand if you do for/ book you can get that free book which also comes and I wanted\nto um make this book you know to really help impact this Million Lives number\nand so like if if if you're like broke listening to this and you have no money to personally put in investing in\nyourself just grab this book you just pay for shipping and it can help you",
+    "metadata": {
+      "domain": "Leadership",
+      "topic": "Career",
+      "content_type": "Advice",
+      "reference_link": "https://www.youtube.com/watch?v=3OBREA0u_W4",
+      "source_type": "YouTube"
+    }
+  },
+  {
+    "chunk_id": "chunk_38",
+    "text": "yourself just grab this book you just pay for shipping and it can help you\nactually break into your first it job once you get that first it job you come back to us for upskill training because\nwhy we helped you get into that first job like literally for free because this will give you the $297 course for free\nwhich is a com Tia Network plus that course will build the fundamentals we've had a lot of students just get thatt and\nbreak into their first uh tier one job so um yeah and then personally you can\njust follow me at project Kim on Instagram um and that's my personal handle and yeah that's that's it\nwell uh Terry huge fan over here you you've converted me I love this we'll be\nsending people your way because I think what you're doing is absolutely fantastic it's much needed I think you\nguys are on a great Mission and I want to help you get to that that Million Lives change by 2030 so uh thanks for",
+    "metadata": {
+      "domain": "IT",
+      "topic": "First Job",
+      "content_type": "Advice",
+      "reference_link": "https://www.youtube.com/watch?v=3OBREA0u_W4",
+      "source_type": "YouTube"
+    }
+  },
+  {
+    "chunk_id": "chunk_39",
+    "text": "coming on the show uh like you know look forward to having you back on to uh as as the go progresses and and you open up\nnew courses love to talk about it so this has been fantastic thanks so much Terry thanks\n[Music] Matthew thanks for listening to the\nCyber business podcast we'll see you again next time and be sure to click subscribe to get future",
+    "metadata": {
+      "domain": "IT",
+      "topic": "podcast",
+      "content_type": "Example",
+      "reference_link": "https://www.youtube.com/watch?v=3OBREA0u_W4",
+      "source_type": "YouTube"
+    }
+  }
+]
